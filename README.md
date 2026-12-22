@@ -1,8 +1,8 @@
 ### Mehrdad Farahmand
 
-I work on LLMs, VLMs, data science and deep learning, with a focus on training data: how to
-measure whether a dataset can be trusted, and what to do when it can't. PhD in computer
-science, in NLP. Based in Berlin.
+I work on post-training LLMs and VLMs as well as data science and deep learning. My current focus is training data: how to
+measure whether a dataset can be trusted, and what to do when it can't. I have a PhD in computer
+science, with a specialization in NLP and I am based in Berlin, Germany. 
 
 My open research and open-source work in this area is published through
 [Calibrion](https://www.calibrion.ai), a data lab for AI training data.
